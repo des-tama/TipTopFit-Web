@@ -9,7 +9,7 @@ export const site = {
   contactEmail: 'estawiraspace@gmail.com',
   androidPackage: 'com.estawira.tiptopfit',
   // false = tombol bertuliskan "Segera hadir". Ubah ke true setelah aplikasi lolos review dan tampil di Google Play.
-  playStoreLive: false,
+  playStoreLive: true,
   // Kosongkan sampai aplikasi iOS tersedia di App Store; tombolnya otomatis muncul bila diisi.
   appStoreUrl: '',
   // Tanggal berlaku kebijakan privasi & ketentuan (ubah bila isinya diubah).
